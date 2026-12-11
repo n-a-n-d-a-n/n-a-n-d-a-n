@@ -42,7 +42,6 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 | [KrishiAdvisor AI](https://github.com/n-a-n-d-a-n/krishi-advisor-ai) | Explore crop price forecasts and compare selling, storing and processing produce in a Marathi and English interface. |
 | [FraudGuard](https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n) | Follow my work on the team's fraud-detection module, including model calibration, MLflow registration and SHAP explanations. |
 | [AgriSense](https://github.com/AtharvaK2465-tech/Agrisense) | Explore our team's satellite-based crop monitoring project for Maharashtra. |
-| [LeetCode solutions](https://github.com/n-a-n-d-a-n/lc-solutions) | Browse my data structures and algorithms practice by topic. |
 
 ## More of my work
 
