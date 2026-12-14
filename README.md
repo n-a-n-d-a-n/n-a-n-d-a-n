@@ -1,36 +1,112 @@
-# Nandan Kabra
+<div align="center">
+<pre>
+███╗   ██╗ █████╗ ███╗   ██╗██████╗  █████╗ ███╗   ██╗
+████╗  ██║██╔══██╗████╗  ██║██╔══██╗██╔══██╗████╗  ██║
+██╔██╗ ██║███████║██╔██╗ ██║██║  ██║███████║██╔██╗ ██║
+██║╚██╗██║██╔══██║██║╚██╗██║██║  ██║██╔══██║██║╚██╗██║
+██║ ╚████║██║  ██║██║ ╚████║██████╔╝██║  ██║██║ ╚████║
+╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝
+</pre>
+</div>
 
-I study Artificial Intelligence and Data Science at VIT Pune. I build simulators and ML tools to answer questions about how systems behave when their inputs change.
+<h1 align="center">Hi there 👋, I'm Nandan Kabra</h1>
 
-[LinkedIn](https://www.linkedin.com/in/nandan-kabra-334464332/) · [Email](mailto:kabranandan2006@gmail.com) · [DSA practice](https://github.com/n-a-n-d-a-n/lc-solutions)
+<h3 align="center">
+  🎓 B.Tech | TY | AI & Data Science @ VIT Pune <br/>
+  🤖 ML Engineer • Security Tools Builder • Open Source Contributor
+</h3>
 
-## Experiments you can reproduce
+I study AI and Data Science at VIT Pune. I build tools for exploring how algorithms behave, from operating-system scheduling to machine learning under noisy data.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nandan-kabra-334464332/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://x.com/_nandan1131_/"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/TA22/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://unstop.com/u/nandakab5679"><img src="https://img.shields.io/badge/Unstop-4A90E2?style=for-the-badge&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=n-a-n-d-a-n&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
+</p>
+
+## Selected projects
 
 | Project | What to try |
 | --- | --- |
-| [AI Model Performance Simulator](https://github.com/n-a-n-d-a-n/a-i-m-p-s#reproduce-an-iris-evaluation) | Add Gaussian noise to the same 30 held-out Iris examples. Compare accuracy and ROC-AUC across three classifiers. |
-| [OSim](https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment) | Change the page replacement policy for one six-access workload. LRU finishes in 12 ticks, while FIFO takes 14. |
-| [Network Route Optimizer](https://github.com/n-a-n-d-a-n/network-route-optimizer#reproduce-a-route-change) | Add congestion to one link and find the cost at which two routes tie. Compare Dijkstra, A* and Bellman–Ford. |
+| [OSim](https://github.com/n-a-n-d-a-n/oSim-simulator) | Run the CPU scheduling benchmark and compare how long the same three processes wait under FCFS and shortest-job-first. The web console also covers memory allocation, paging and deadlocks. |
+| [AI Model Performance Simulator](https://github.com/n-a-n-d-a-n/a-i-m-p-s) | Reproduce an Iris evaluation, then compare how three classifiers respond to distorted inputs. Explore [my contributions to the team implementation](https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n). |
+| [KrishiAdvisor AI](https://github.com/n-a-n-d-a-n/krishi-advisor-ai) | Explore crop price forecasts and compare selling, storing and processing produce in a Marathi and English interface. |
+| [FraudGuard](https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n) | Follow my work on the team's fraud-detection module, including model calibration, MLflow registration and SHAP explanations. |
+| [AgriSense](https://github.com/AtharvaK2465-tech/Agrisense) | Explore our team's satellite-based crop monitoring project for Maharashtra. |
 
-## Applied machine learning
+## More of my work
 
-- [AgriSense](https://github.com/n-a-n-d-a-n/AgriSense) explores satellite imagery for Maharashtra farms, including how cloud cover limits what we can infer.
-- [KrishiAdvisor](https://github.com/n-a-n-d-a-n/krishi-advisor-ai) compares selling, storing and processing crops using price forecasts and costs.
-- [Industrial IoT anomaly detection](https://github.com/n-a-n-d-a-n/iot-anomaly-ml) combines unsupervised models and shows which sensor readings contributed to an alert.
+- [AI practicals in C and C++](https://github.com/n-a-n-d-a-n/explainable-ai-XAI) pairs the same exercise with two implementations and sample inputs.
+- [Aegis](https://github.com/n-a-n-d-a-n/aegis) explores anonymous reporting with a FastAPI backend and Cloudflare Workers frontend.
 
-## Team experience
+<details>
+<summary>🚀 Featured project descriptions</summary>
 
-During my Infosys Springboard internship, I worked on insider threat detection using behavioural features and unsupervised models. My work included preparing activity logs, comparing anomaly detectors and explaining risk scores.
 
-- [My FraudGuard contributions](https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n) cover fraud model calibration, MLflow registration and SHAP explanations.
-- [My simulator contributions](https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n) include FastAPI endpoints for simulation, analysis and recommendations.
+### 🛡️ [Aegis - Zero-Trust Whistleblower Platform](https://github.com/n-a-n-d-a-n/aegis)
+Secure anonymous reporting platform with **RSA-4096 + AES-256-GCM** end-to-end encryption.
+Built with FastAPI backend, Cloudflare Worker frontend, Docker, and GitHub Actions CI/CD.
+> `FastAPI` `Cloudflare Workers` `Docker` `GitHub Actions` `Python`
 
-## Research interests
+### 🤖 [AI Model Performance Simulator](https://github.com/n-a-n-d-a-n/a-i-m-p-s)
+Streamlit-based ML robustness testing tool - benchmarks models under noise, class imbalance, and adversarial conditions with visual diagnostics.
+> `Python` `Streamlit` `scikit-learn` `Matplotlib` `pandas`
 
-I study how noise, distribution shifts and missing features affect classifier performance. I have also worked on YOLOv8 pothole detection with location logging and duplicate filtering.
+### 🌾 [KrishiAdvisor AI](https://github.com/n-a-n-d-a-n/krishi-advisor-ai)
+Bilingual (Marathi + English) crop price prediction and sell/store/process strategy recommender for Maharashtra farmers. Hackathon project with 30 crop-specific spoilage profiles using ICAR/NHB data.
+> `Flask` `Python` `ML` `bilingual NLP`
 
-## Tools and practice
+### 🕳️ Pothole Detection System
+Real-time road defect detection using **YOLOv8** with GPS geolocation tagging and automated Google Sheets reporting.
+> `YOLOv8` `OpenCV` `Python` `Geolocation`
 
-Python · C++ · SQL · scikit-learn · OpenCV · FastAPI · Flask · React · Git
+### 🎵 Facial Expression Music Recommendation System
+Pure Python music recommender that maps detected facial expressions to mood-based track suggestions.
+> `OpenCV` `Python` `face detection`
 
-[AI practicals in C and C++](https://github.com/n-a-n-d-a-n/explainable-ai-XAI) · [Aegis reporting prototype](https://github.com/n-a-n-d-a-n/aegis)
+</details>
+
+---
+
+## 🛠️ Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,cpp,flask,fastapi,react,mongodb,git,opencv,sklearn" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/n-a-n-d-a-n#js-contribution-activity-description"><img alt="Nandan’s GitHub contribution streak" src="https://streak-stats.demolab.com?user=n-a-n-d-a-n&theme=radical" /></a>
+</p>
+
+---
+
+[View my contribution calendar on GitHub](https://github.com/n-a-n-d-a-n#js-contribution-activity-description)
+
+## 🎯 Currently
+
+- 📱 Getting into **App Development** - exploring mobile-first builds
+- 🧠 Grinding **DSA & Problem Solving** for placements
+- 🔬 Going deep into **ML internals** - beyond just learning, into the math and architecture
+
+---
+
+## 📫 Connect with Me
+
+- 📧 **Email** - [kabranandan2006@gmail.com](mailto:kabranandan2006@gmail.com)
+- 💼 **LinkedIn** - [Nandan Kabra](https://www.linkedin.com/in/nandan-kabra-334464332/)
+- 🐙 **GitHub** - [n-a-n-d-a-n](https://github.com/n-a-n-d-a-n)
