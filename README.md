@@ -45,7 +45,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 
 ## More of my work
 
-- [AI practicals in C and C++](https://github.com/n-a-n-d-a-n/explainable-ai-XAI) pairs the same exercise with two implementations and sample inputs.
+- [INDRA-IIoT](https://github.com/n-a-n-d-a-n/INDRA-IIoT) uses machine learning to flag unusual sensor readings in water treatment and distribution systems.
 - [Aegis](https://github.com/n-a-n-d-a-n/aegis) explores anonymous reporting with a FastAPI backend and Cloudflare Workers frontend.
 
 <details>
