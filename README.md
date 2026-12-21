@@ -5,9 +5,9 @@
   🤖 ML Engineer • Security Tools Builder • Open Source Contributor
 </h3>
 
-<h3 align="center">
+<h5 align="center">
 I study AI and Data Science at VIT Pune. I build tools for exploring how algorithms behave, from operating-system scheduling to machine learning under noisy data.
-</h3>
+</h5>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nandan-kabra-334464332/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
