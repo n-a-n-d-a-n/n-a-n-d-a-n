@@ -10,7 +10,6 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 <p align="center">
   <a href="https://www.linkedin.com/in/nandan-kabra-334464332/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/_nandan1131_/"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/TA22/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="https://unstop.com/u/nandakab5679"><img src="https://img.shields.io/badge/Unstop-4A90E2?style=for-the-badge&logoColor=white"/></a>
 </p>
 
@@ -84,8 +83,6 @@ Pure Python music recommender that maps detected facial expressions to mood-base
 
 ---
 
-[View my contribution calendar on GitHub](https://github.com/n-a-n-d-a-n#js-contribution-activity-description)
-
 ## 🎯 Currently
 
 - 📱 Getting into **App Development** - exploring mobile-first builds
@@ -98,4 +95,3 @@ Pure Python music recommender that maps detected facial expressions to mood-base
 
 - 📧 **Email** - [kabranandan2006@gmail.com](mailto:kabranandan2006@gmail.com)
 - 💼 **LinkedIn** - [Nandan Kabra](https://www.linkedin.com/in/nandan-kabra-334464332/)
-- 🐙 **GitHub** - [n-a-n-d-a-n](https://github.com/n-a-n-d-a-n)
