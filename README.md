@@ -55,7 +55,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <p><strong>Payment fraud detection</strong></p>
   <p>I worked on the team’s fraud detection module, calibrating risk scores, registering models in MLflow and using SHAP to explain individual predictions.</p>
   <p><img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-BB4625?style=flat-square"> <img alt="MLflow" src="https://img.shields.io/badge/MLflow-1268AB?style=flat-square&amp;logo=mlflow&amp;logoColor=white"> <img alt="SHAP" src="https://img.shields.io/badge/SHAP-7645A8?style=flat-square"></p>
-  <p><a href="https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n">My commits</a> · <a href="https://github.com/Prajwal-Gidde/FraudGuard">Source code</a></p>
+  <p><a href="https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n"><img alt="My commits" src="https://img.shields.io/badge/My%20commits-25469A?style=for-the-badge"></a> <a href="https://github.com/Prajwal-Gidde/FraudGuard"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 </tr>
 <tr>
