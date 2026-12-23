@@ -83,9 +83,9 @@ Built with FastAPI backend, Cloudflare Worker frontend, Docker, and GitHub Actio
 Streamlit-based ML robustness testing tool - benchmarks models under noise, class imbalance, and adversarial conditions with visual diagnostics.
 > `Python` `Streamlit` `scikit-learn` `Matplotlib` `pandas`
 
-### 🌾 [KrishiAdvisor AI](https://github.com/n-a-n-d-a-n/krishi-advisor-ai)
-Bilingual (Marathi + English) crop price prediction and sell/store/process strategy recommender for Maharashtra farmers. Hackathon project with 30 crop-specific spoilage profiles using ICAR/NHB data.
-> `Flask` `Python` `ML` `bilingual NLP`
+### 🌐 [Congestion-Aware Route Optimizer](https://github.com/n-a-n-d-a-n/network-route-optimizer)
+Change link costs to see when a router switches paths. Compare ten routing algorithms and inspect their forwarding tables in a Flask console.
+> `Python` `NetworkX` `Flask`
 
 ### 🕳️ Pothole Detection System
 Real-time road defect detection using **YOLOv8** with GPS geolocation tagging and automated Google Sheets reporting.
