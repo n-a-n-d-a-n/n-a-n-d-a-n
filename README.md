@@ -63,6 +63,15 @@
   <p><a href="https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n"><img alt="My commits" src="https://img.shields.io/badge/My%20commits-25469A?style=for-the-badge"></a> <a href="https://github.com/Prajwal-Gidde/FraudGuard"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 </tr>
+<tr>
+<td align="center" colspan="2" valign="top">
+  <h3>🌿 PantryPilot</h3>
+  <p><strong>Vegetarian kitchen assistant</strong></p>
+  <p>Photograph your groceries to add them to your pantry, track expiry dates and find vegetarian recipes that use what you already have. Available in Hindi and English.</p>
+  <p><img alt="React" src="https://img.shields.io/badge/React-176994?style=flat-square&amp;logo=react&amp;logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-B94C00?style=flat-square&amp;logo=firebase&amp;logoColor=white"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-7452AB?style=flat-square&amp;logo=googlegemini&amp;logoColor=white"></p>
+  <p><a href="https://github.com/n-a-n-d-a-n/pantry-pilot#-key-features"><img alt="Key features" src="https://img.shields.io/badge/Key%20features-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/pantry-pilot"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
+</td>
+</tr>
 </table>
 
 ---
