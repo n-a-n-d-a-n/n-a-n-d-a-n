@@ -39,7 +39,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <p><strong>Classifier robustness testing</strong></p>
   <p>Add noise to the Iris dataset and see how quickly accuracy drops for a decision tree, a random forest and a support vector machine.</p>
   <p><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-D73B42?style=flat-square&amp;logo=streamlit&amp;logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-DF7300?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white"> <img alt="Plotly" src="https://img.shields.io/badge/Plotly-4057A1?style=flat-square&amp;logo=plotly&amp;logoColor=white"></p>
-  <p><a href="https://a-i-m-p-s.streamlit.app/">Live demo</a> · <a href="https://github.com/n-a-n-d-a-n/a-i-m-p-s">Source code</a> · <a href="https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n">My commits</a></p>
+  <p><a href="https://a-i-m-p-s.streamlit.app/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/a-i-m-p-s"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a> <a href="https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n"><img alt="My commits" src="https://img.shields.io/badge/My%20commits-465672?style=for-the-badge"></a></p>
 </td>
 </tr>
 <tr>
