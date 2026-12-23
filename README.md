@@ -110,11 +110,3 @@ Pure Python music recommender that maps detected facial expressions to mood-base
     <img src="https://skillicons.dev/icons?i=python,cpp,c,flask,fastapi,react,mongodb,git,opencv,sklearn,blender,firebase,github,html,css,js,linux,md,mysql,nodejs,sqlite,solidity,unity" />
   </a>
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/n-a-n-d-a-n#js-contribution-activity-description"><img alt="Nandan’s GitHub contribution streak" src="https://streak-stats.demolab.com?user=n-a-n-d-a-n&theme=radical" /></a>
-</p>
