@@ -25,13 +25,44 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 
 ## Selected projects
 
-| Project | What to try |
-| --- | --- |
-| [OSim](https://github.com/n-a-n-d-a-n/oSim-simulator) | Run the CPU scheduling benchmark and compare how long the same three processes wait under FCFS and shortest-job-first. The web console also covers memory allocation, paging and deadlocks. |
-| [AI Model Performance Simulator](https://github.com/n-a-n-d-a-n/a-i-m-p-s) | Reproduce an Iris evaluation, then compare how three classifiers respond to distorted inputs. Explore [my contributions to the team implementation](https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n). |
-| [KrishiAdvisor AI](https://github.com/n-a-n-d-a-n/krishi-advisor-ai) | Explore crop price forecasts and compare selling, storing and processing produce in a Marathi and English interface. |
-| [FraudGuard](https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n) | Follow my work on the team's fraud-detection module, including model calibration, MLflow registration and SHAP explanations. |
-| [AgriSense](https://github.com/AtharvaK2465-tech/Agrisense) | Explore our team's satellite-based crop monitoring project for Maharashtra. |
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3>💻 OSim</h3>
+  <p><strong>Operating system simulator</strong></p>
+  <p>Run the same workload under FCFS and shortest-job-first. Compare waiting times, then step through memory allocation, page faults and deadlocks.</p>
+  <p><a href="https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment">Try an experiment</a> · <a href="https://github.com/n-a-n-d-a-n/oSim-simulator">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+  <h3>📊 AI Model Performance Simulator</h3>
+  <p><strong>Classifier robustness testing</strong></p>
+  <p>Add noise to the Iris dataset and see how quickly accuracy drops for a decision tree, a random forest and a support vector machine.</p>
+  <p><a href="https://a-i-m-p-s.streamlit.app/">Live demo</a> · <a href="https://github.com/n-a-n-d-a-n/a-i-m-p-s">Source code</a> · <a href="https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n">My commits</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>🌾 KrishiAdvisor AI</h3>
+  <p><strong>Crop price forecasts for Maharashtra</strong></p>
+  <p>Compare estimated returns from selling a crop now, storing it or processing it. Farmers can explore the forecasts in Marathi or English.</p>
+  <p><a href="https://krishi-advisor-ai.onrender.com">Live demo</a> · <a href="https://github.com/n-a-n-d-a-n/krishi-advisor-ai">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+  <h3>🛡️ FraudGuard</h3>
+  <p><strong>Payment fraud detection</strong></p>
+  <p>I worked on the team’s fraud detection module, calibrating risk scores, registering models in MLflow and using SHAP to explain individual predictions.</p>
+  <p><a href="https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n">My commits</a> · <a href="https://github.com/Prajwal-Gidde/FraudGuard">Source code</a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+  <h3>🛰️ AgriSense</h3>
+  <p><strong>Satellite crop monitoring for Maharashtra</strong></p>
+  <p>Draw two fields on a map to compare crop health side by side. Our team’s pipeline checks Sentinel-2 imagery for cloud cover and shifts the date range when clouds obscure the fields.</p>
+  <p><a href="https://github.com/AtharvaK2465-tech/Agrisense#how-it-works">How it works</a> · <a href="https://github.com/AtharvaK2465-tech/Agrisense">Source code</a></p>
+</td>
+</tr>
+</table>
 
 ## More of my work
 
