@@ -32,7 +32,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <p><strong>Operating system simulator</strong></p>
   <p>Run the same workload under FCFS and shortest-job-first. Compare waiting times, then step through memory allocation, page faults and deadlocks.</p>
   <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-00897B?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Pyodide" src="https://img.shields.io/badge/Pyodide-6146AD?style=flat-square"></p>
-  <p><a href="https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment">Try an experiment</a> · <a href="https://github.com/n-a-n-d-a-n/oSim-simulator">Source code</a></p>
+  <p><a href="https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment"><img alt="Try an experiment" src="https://img.shields.io/badge/Try%20an%20experiment-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/oSim-simulator"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 <td width="50%" valign="top">
   <h3>📊 AI Model Performance Simulator</h3>
