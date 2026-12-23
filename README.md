@@ -31,6 +31,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <h3>💻 OSim</h3>
   <p><strong>Operating system simulator</strong></p>
   <p>Run the same workload under FCFS and shortest-job-first. Compare waiting times, then step through memory allocation, page faults and deadlocks.</p>
+  <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-00897B?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Pyodide" src="https://img.shields.io/badge/Pyodide-6146AD?style=flat-square"></p>
   <p><a href="https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment">Try an experiment</a> · <a href="https://github.com/n-a-n-d-a-n/oSim-simulator">Source code</a></p>
 </td>
 <td width="50%" valign="top">
