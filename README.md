@@ -38,6 +38,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <h3>📊 AI Model Performance Simulator</h3>
   <p><strong>Classifier robustness testing</strong></p>
   <p>Add noise to the Iris dataset and see how quickly accuracy drops for a decision tree, a random forest and a support vector machine.</p>
+  <p><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-D73B42?style=flat-square&amp;logo=streamlit&amp;logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-DF7300?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white"> <img alt="Plotly" src="https://img.shields.io/badge/Plotly-4057A1?style=flat-square&amp;logo=plotly&amp;logoColor=white"></p>
   <p><a href="https://a-i-m-p-s.streamlit.app/">Live demo</a> · <a href="https://github.com/n-a-n-d-a-n/a-i-m-p-s">Source code</a> · <a href="https://github.com/AtharvaK2465-tech/AI-Model-Performance-Simulator/commits?author=n-a-n-d-a-n">My commits</a></p>
 </td>
 </tr>
