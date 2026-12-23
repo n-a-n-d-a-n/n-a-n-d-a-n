@@ -64,7 +64,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <p><strong>Satellite crop monitoring for Maharashtra</strong></p>
   <p>Draw two fields on a map to compare crop health side by side. Our team’s pipeline checks Sentinel-2 imagery for cloud cover and shifts the date range when clouds obscure the fields.</p>
   <p><img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-16695B?style=flat-square&amp;logo=langgraph&amp;logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-D73B42?style=flat-square&amp;logo=streamlit&amp;logoColor=white"> <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-388341?style=flat-square&amp;logo=leaflet&amp;logoColor=white"> <img alt="Sentinel-2" src="https://img.shields.io/badge/Sentinel--2-304F90?style=flat-square"></p>
-  <p><a href="https://github.com/AtharvaK2465-tech/Agrisense#how-it-works">How it works</a> · <a href="https://github.com/AtharvaK2465-tech/Agrisense">Source code</a></p>
+  <p><a href="https://github.com/AtharvaK2465-tech/Agrisense#how-it-works"><img alt="How it works" src="https://img.shields.io/badge/How%20it%20works-25469A?style=for-the-badge"></a> <a href="https://github.com/AtharvaK2465-tech/Agrisense"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 </tr>
 </table>
