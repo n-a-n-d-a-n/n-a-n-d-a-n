@@ -48,7 +48,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <p><strong>Crop price forecasts for Maharashtra</strong></p>
   <p>Compare estimated returns from selling a crop now, storing it or processing it. Farmers can explore the forecasts in Marathi or English.</p>
   <p><img alt="Flask" src="https://img.shields.io/badge/Flask-343A40?style=flat-square&amp;logo=flask&amp;logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-DF7300?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-176994?style=flat-square&amp;logo=sqlite&amp;logoColor=white"></p>
-  <p><a href="https://krishi-advisor-ai.onrender.com">Live demo</a> · <a href="https://github.com/n-a-n-d-a-n/krishi-advisor-ai">Source code</a></p>
+  <p><a href="https://krishi-advisor-ai.onrender.com"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/krishi-advisor-ai"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 <td width="50%" valign="top">
   <h3>🛡️ FraudGuard</h3>
