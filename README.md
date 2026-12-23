@@ -43,6 +43,15 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 </td>
 </tr>
 <tr>
+<td colspan="2" valign="top">
+  <h3>🛰️ AgriSense</h3>
+  <p><strong>Satellite crop monitoring for Maharashtra</strong></p>
+  <p>Draw two fields on a map to compare crop health side by side. Our team’s pipeline checks Sentinel-2 imagery for cloud cover and shifts the date range when clouds obscure the fields.</p>
+  <p><img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-16695B?style=flat-square&amp;logo=langgraph&amp;logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-D73B42?style=flat-square&amp;logo=streamlit&amp;logoColor=white"> <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-388341?style=flat-square&amp;logo=leaflet&amp;logoColor=white"> <img alt="Sentinel-2" src="https://img.shields.io/badge/Sentinel--2-304F90?style=flat-square"></p>
+  <p><a href="https://github.com/AtharvaK2465-tech/Agrisense#how-it-works"><img alt="How it works" src="https://img.shields.io/badge/How%20it%20works-25469A?style=for-the-badge"></a> <a href="https://github.com/AtharvaK2465-tech/Agrisense"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <h3>🌾 KrishiAdvisor AI</h3>
   <p><strong>Crop price forecasts for Maharashtra</strong></p>
@@ -56,15 +65,6 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
   <p>I worked on the team’s fraud detection module, calibrating risk scores, registering models in MLflow and using SHAP to explain individual predictions.</p>
   <p><img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-BB4625?style=flat-square"> <img alt="MLflow" src="https://img.shields.io/badge/MLflow-1268AB?style=flat-square&amp;logo=mlflow&amp;logoColor=white"> <img alt="SHAP" src="https://img.shields.io/badge/SHAP-7645A8?style=flat-square"></p>
   <p><a href="https://github.com/Prajwal-Gidde/FraudGuard/commits?author=n-a-n-d-a-n"><img alt="My commits" src="https://img.shields.io/badge/My%20commits-25469A?style=for-the-badge"></a> <a href="https://github.com/Prajwal-Gidde/FraudGuard"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-  <h3>🛰️ AgriSense</h3>
-  <p><strong>Satellite crop monitoring for Maharashtra</strong></p>
-  <p>Draw two fields on a map to compare crop health side by side. Our team’s pipeline checks Sentinel-2 imagery for cloud cover and shifts the date range when clouds obscure the fields.</p>
-  <p><img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-16695B?style=flat-square&amp;logo=langgraph&amp;logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-D73B42?style=flat-square&amp;logo=streamlit&amp;logoColor=white"> <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-388341?style=flat-square&amp;logo=leaflet&amp;logoColor=white"> <img alt="Sentinel-2" src="https://img.shields.io/badge/Sentinel--2-304F90?style=flat-square"></p>
-  <p><a href="https://github.com/AtharvaK2465-tech/Agrisense#how-it-works"><img alt="How it works" src="https://img.shields.io/badge/How%20it%20works-25469A?style=for-the-badge"></a> <a href="https://github.com/AtharvaK2465-tech/Agrisense"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 </tr>
 </table>
