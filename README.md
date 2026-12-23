@@ -65,38 +65,6 @@
 </tr>
 </table>
 
-## More of my work
-
-- [INDRA-IIoT](https://github.com/n-a-n-d-a-n/INDRA-IIoT) uses machine learning to flag unusual sensor readings in water treatment and distribution systems.
-- [Aegis](https://github.com/n-a-n-d-a-n/aegis) explores anonymous reporting with a FastAPI backend and Cloudflare Workers frontend.
-
-<details>
-<summary>🚀 Featured project descriptions</summary>
-
-
-### 🛡️ [Aegis - Zero-Trust Whistleblower Platform](https://github.com/n-a-n-d-a-n/aegis)
-Secure anonymous reporting platform with **RSA-4096 + AES-256-GCM** end-to-end encryption.
-Built with FastAPI backend, Cloudflare Worker frontend, Docker, and GitHub Actions CI/CD.
-> `FastAPI` `Cloudflare Workers` `Docker` `GitHub Actions` `Python`
-
-### 🤖 [AI Model Performance Simulator](https://github.com/n-a-n-d-a-n/a-i-m-p-s)
-Streamlit-based ML robustness testing tool - benchmarks models under noise, class imbalance, and adversarial conditions with visual diagnostics.
-> `Python` `Streamlit` `scikit-learn` `Matplotlib` `pandas`
-
-### 🌐 [Congestion-Aware Route Optimizer](https://github.com/n-a-n-d-a-n/network-route-optimizer)
-Change link costs to see when a router switches paths. Compare ten routing algorithms and inspect their forwarding tables in a Flask console.
-> `Python` `NetworkX` `Flask`
-
-### 🕳️ Pothole Detection System
-Real-time road defect detection using **YOLOv8** with GPS geolocation tagging and automated Google Sheets reporting.
-> `YOLOv8` `OpenCV` `Python` `Geolocation`
-
-### 🎵 Facial Expression Music Recommendation System
-Pure Python music recommender that maps detected facial expressions to mood-based track suggestions.
-> `OpenCV` `Python` `face detection`
-
-</details>
-
 ---
 
 ## 🛠️ Stack
