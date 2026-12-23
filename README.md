@@ -76,10 +76,20 @@
 
 ---
 
-## 🛠️ Stack
+<h2 align="center">🛠️ Stack</h2>
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,c,flask,fastapi,react,mongodb,git,opencv,sklearn,blender,firebase,github,html,css,js,linux,md,mysql,nodejs,sqlite,solidity,unity" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,c,flask,fastapi,react,mongodb,git" alt="python, cpp, c, flask, fastapi, react, mongodb, git" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=opencv,sklearn,blender,firebase,github,html,css,js" alt="opencv, sklearn, blender, firebase, github, html, css, js" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,md,mysql,nodejs,sqlite,solidity,unity" alt="linux, md, mysql, nodejs, sqlite, solidity, unity" />
   </a>
 </p>
