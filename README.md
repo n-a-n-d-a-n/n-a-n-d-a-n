@@ -6,7 +6,7 @@
 </h3>
 
 <h5 align="center">
-I study AI and Data Science at VIT Pune. I build tools for exploring how algorithms behave, from operating-system scheduling to machine learning under noisy data.
+I build tools to simulate CPU scheduling, test how models handle noisy data, and explain why transactions get flagged for fraud.
 </h5>
 
 <p align="center">
