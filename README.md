@@ -2,7 +2,7 @@
 
 <h3 align="center">
   🎓 B.Tech | TY | AI & Data Science @ VIT Pune <br/>
-  🤖 ML Engineer • Security Tools Builder • Open Source Contributor
+  ⚡ Applied AI • Systems Engineering • Cybersecurity
 </h3>
 
 <h5 align="center">
