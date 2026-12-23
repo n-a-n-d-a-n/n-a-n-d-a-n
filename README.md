@@ -19,7 +19,7 @@
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
 </p>
 
-## Selected projects
+<h2 align="center">🚀 Featured Work</h2>
 
 <table>
 <tr>
