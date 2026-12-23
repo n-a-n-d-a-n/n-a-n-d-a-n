@@ -27,14 +27,14 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
   <h3>💻 OSim</h3>
   <p><strong>Operating system simulator</strong></p>
   <p>Run the same workload under FCFS and shortest-job-first. Compare waiting times, then step through memory allocation, page faults and deadlocks.</p>
   <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-00897B?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Pyodide" src="https://img.shields.io/badge/Pyodide-6146AD?style=flat-square"></p>
   <p><a href="https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment"><img alt="Try an experiment" src="https://img.shields.io/badge/Try%20an%20experiment-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/oSim-simulator"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
   <h3>📊 AI Model Performance Simulator</h3>
   <p><strong>Classifier robustness testing</strong></p>
   <p>Add noise to the Iris dataset and see how quickly accuracy drops for a decision tree, a random forest and a support vector machine.</p>
@@ -43,7 +43,7 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td align="center" colspan="2" valign="top">
   <h3>🛰️ AgriSense</h3>
   <p><strong>Satellite crop monitoring for Maharashtra</strong></p>
   <p>Draw two fields on a map to compare crop health side by side. Our team’s pipeline checks Sentinel-2 imagery for cloud cover and shifts the date range when clouds obscure the fields.</p>
@@ -52,14 +52,14 @@ I study AI and Data Science at VIT Pune. I build tools for exploring how algorit
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
   <h3>🌾 KrishiAdvisor AI</h3>
   <p><strong>Crop price forecasts for Maharashtra</strong></p>
   <p>Compare estimated returns from selling a crop now, storing it or processing it. Farmers can explore the forecasts in Marathi or English.</p>
   <p><img alt="Flask" src="https://img.shields.io/badge/Flask-343A40?style=flat-square&amp;logo=flask&amp;logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-DF7300?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-176994?style=flat-square&amp;logo=sqlite&amp;logoColor=white"></p>
   <p><a href="https://krishi-advisor-ai.onrender.com"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/krishi-advisor-ai"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
   <h3>🛡️ FraudGuard</h3>
   <p><strong>Payment fraud detection</strong></p>
   <p>I worked on the team’s fraud detection module, calibrating risk scores, registering models in MLflow and using SHAP to explain individual predictions.</p>
