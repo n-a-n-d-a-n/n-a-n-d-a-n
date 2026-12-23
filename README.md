@@ -5,10 +5,6 @@
   ⚡ Applied AI • Systems Engineering • Cybersecurity
 </h3>
 
-<h5 align="center">
-I build tools to simulate CPU scheduling, test how models handle noisy data, and explain why transactions get flagged for fraud.
-</h5>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/nandan-kabra-334464332/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/_nandan1131_/"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white"/></a>
