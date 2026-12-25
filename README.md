@@ -24,11 +24,11 @@
 <table>
 <tr>
 <td align="center" width="50%" valign="top">
-  <h3>💻 OSim</h3>
-  <p><strong>Operating system simulator</strong></p>
-  <p>Run the same workload under FCFS and shortest-job-first. Compare waiting times, then step through memory allocation, page faults and deadlocks.</p>
-  <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-00897B?style=flat-square&amp;logo=fastapi&amp;logoColor=white"> <img alt="Pyodide" src="https://img.shields.io/badge/Pyodide-6146AD?style=flat-square"></p>
-  <p><a href="https://github.com/n-a-n-d-a-n/oSim-simulator#try-an-experiment"><img alt="Try an experiment" src="https://img.shields.io/badge/Try%20an%20experiment-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/oSim-simulator"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
+  <h3>📈 IPOQuant</h3>
+  <p><strong>Zerodha Kite &amp; Indian IPO workspace</strong></p>
+  <p>Stream live WebSocket ticks, inspect intraday charts and indicators, and backtest Indian IPO GMP against actual NSE listings. Includes a Telegram bot, local web dashboard and guarded dry-run orders.</p>
+  <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"> <img alt="Kite CLI" src="https://img.shields.io/badge/Kite%20CLI-00897B?style=flat-square"> <img alt="Telegram Bot" src="https://img.shields.io/badge/Telegram%20Bot-6146AD?style=flat-square&amp;logo=telegram&amp;logoColor=white"></p>
+  <p><a href="https://github.com/n-a-n-d-a-n/IPOQuant#complete-command-reference"><img alt="Key features" src="https://img.shields.io/badge/Key%20features-25469A?style=for-the-badge"></a> <a href="https://github.com/n-a-n-d-a-n/IPOQuant"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-101B30?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 <td align="center" width="50%" valign="top">
   <h3>📊 AI Model Performance Simulator</h3>
